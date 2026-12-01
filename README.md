@@ -12,7 +12,7 @@ Search the HTML for `[` to find placeholders: quote and payment terms, crew and 
 
 Not yet on the site: California Seller of Travel number (add to the footer once issued). The privacy policy, terms and broker disclosure are drafts that need legal review.
 
-The quote form has no backend. GitHub Pages is static, so point the form at a form service or replace it with a mailto link.
+The quote form posts to Web3Forms, which emails each request to hello@flywestridge.com. The access key is in request-a-quote.html.
 
 ## Hosting
 
